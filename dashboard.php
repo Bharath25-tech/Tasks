@@ -16,7 +16,7 @@ if (!isset($_SESSION['username'])) {
 <body>
 
 <div class="dashboard">
-    <h2>Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?> 👋</h2>
+    <h2>Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?></h2>
     <p>You have successfully logged in.</p>
 
     <a href="logout.php" class="logout-btn">Logout</a>
